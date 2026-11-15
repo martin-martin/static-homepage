@@ -1354,5 +1354,17 @@
     "title": "Python 3.15 Ships and Other Python News for November 2026",
     "date": "2026-11-02T14:00:00Z",
     "description": "Python 3.15 ships, 3.16 eyes None-aware operators, eight broken CA keys trigger security releases, and Anthropic drops temperature."
+  },
+  "https://realpython.com/ai-benchmark-claude-fable-5-2/": {
+    "author": "Martin Breuss",
+    "title": "Claude Fable 5.2 Draws a Python Reading a Book",
+    "date": "2026-11-10T14:00:00Z",
+    "description": "Explore Claude Fable 5.2's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
+  },
+  "https://realpython.com/tdd-ai-agents/": {
+    "author": "Yuka Tamura",
+    "title": "TDD With AI Agents: Design the Tests First, Let the Agent Implement",
+    "date": "2026-11-09T14:00:00Z",
+    "description": "Learn how to use test-driven development (TDD) with AI agents in Python. Design the tests first, then let a coding agent write code that passes them."
   }
 }
