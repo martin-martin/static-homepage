@@ -1366,5 +1366,17 @@
     "title": "TDD With AI Agents: Design the Tests First, Let the Agent Implement",
     "date": "2026-11-09T14:00:00Z",
     "description": "Learn how to use test-driven development (TDD) with AI agents in Python. Design the tests first, then let a coding agent write code that passes them."
+  },
+  "https://realpython.com/langchain-tutorial/": {
+    "author": "Martin Breuss",
+    "title": "LangChain Tutorial: From Prompts to RAG and AI Agents",
+    "date": "2026-11-23T14:00:00Z",
+    "description": "Learn LangChain in Python step by step. This hands-on LangChain tutorial covers chat models, prompt templates, LCEL chains, RAG, and tool-calling agents."
+  },
+  "https://realpython.com/python-conditional-statements/": {
+    "author": "John Sturtz",
+    "title": "Conditional Statements in Python",
+    "date": "2026-11-24T14:00:00Z",
+    "description": "Master Python conditional statements: write if, elif, and else blocks, and build the complex decision-making logic your programs need."
   }
 }
