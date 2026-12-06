@@ -1378,5 +1378,23 @@
     "title": "Conditional Statements in Python",
     "date": "2026-11-24T14:00:00Z",
     "description": "Master Python conditional statements: write if, elif, and else blocks, and build the complex decision-making logic your programs need."
+  },
+  "https://realpython.com/introducing-realjs/": {
+    "author": "Dan Bader",
+    "title": "Introducing RealJS: The Real Python Approach, Now for JavaScript",
+    "date": "2026-12-03T14:00:00Z",
+    "description": "RealJS, the JavaScript sibling of Real Python, is live. Here's why we built it, what it means for Real Python, and where Python developers can start."
+  },
+  "https://realpython.com/python-cli-testing/": {
+    "author": "Kyle Stratis",
+    "title": "4 Techniques for Testing Python Command-Line (CLI) Apps",
+    "date": "2026-12-05T14:00:00Z",
+    "description": "Four techniques for Python CLI testing: print debugging, a visual debugger, unit tests with pytest and mocks, and integration testing."
+  },
+  "https://realpython.com/python-comments-guide/": {
+    "author": "Jaya Zhané",
+    "title": "Writing Comments in Python (Guide)",
+    "date": "2026-12-05T14:00:00Z",
+    "description": "Learn to write Python comments that are clean, concise, and useful. See which types of comments to avoid and how to practice writing cleaner ones."
   }
 }
